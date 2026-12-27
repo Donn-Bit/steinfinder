@@ -1,23 +1,24 @@
 :root {
   /* Khaki und Erdbraun: Feldbuch-Papier, Leder, Olivgrün */
-  --bg: #e9e1cd;
-  --card: #f8f3e6;
-  --ink: #2b2217;
-  --muted: #6e624d;
-  --line: #d2c5a6;
-  --accent: #5a4024;
-  --accent-ink: #fbf6ea;
-  --accent-soft: #e1d5b6;
-  --khaki: #8c7d49;
-  --ok: #4f5c1c;
-  --ok-soft: #e0e3bf;
-  --warn: #9a3b14;
-  --warn-soft: #f2dac6;
-  --bar-bg: #2b2217;
-  --bar-ink: #b3a587;
-  --bar-on: #ecd9a4;
+  --bg: #f4eedf;
+  --card: #fffbf2;
+  --ink: #1c140a;
+  --muted: #594d39;
+  --line: #cbbc97;
+  --accent: #472e16;
+  --accent-ink: #fffaf0;
+  --accent-soft: #eadfc2;
+  --khaki: #766830;
+  --ok: #414d12;
+  --ok-soft: #e4e8c4;
+  --warn: #8a2f0c;
+  --warn-soft: #f6e0cd;
+  --bar-bg: #2a1e11;
+  --bar-ink: #c4b697;
+  --bar-on: #f6e3ad;
   --shadow: 0 1px 2px rgba(60, 42, 18, 0.06), 0 6px 18px rgba(60, 42, 18, 0.07);
-  --serif: ui-serif, 'New York', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --serif: 'Fraunces Variable', ui-serif, 'New York', 'Iowan Old Style', Palatino, Georgia, serif;
+  --sans: 'Figtree Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
   --radius: 16px;
   --tabs: 62px;
   color-scheme: light dark;
@@ -25,21 +26,21 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #17130e;
-    --card: #231d15;
-    --ink: #efe6d2;
-    --muted: #ab9e86;
-    --line: #3d3426;
-    --accent: #d6ba7c;
+    --bg: #1a150f;
+    --card: #272017;
+    --ink: #f8f0de;
+    --muted: #c0b298;
+    --line: #4a3f2e;
+    --accent: #e3c888;
     --accent-ink: #20180c;
     --accent-soft: #3a3020;
-    --khaki: #a8995f;
+    --khaki: #bcac6c;
     --ok: #bccb7c;
     --ok-soft: #2e3418;
     --warn: #f0a373;
     --warn-soft: #40261a;
     --bar-bg: #100d09;
-    --bar-ink: #8f836d;
+    --bar-ink: #a3967e;
     --bar-on: #e3c98a;
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 18px rgba(0, 0, 0, 0.25);
   }
@@ -52,7 +53,8 @@ html, body { margin: 0; height: 100%; }
 body {
   background: var(--bg);
   color: var(--ink);
-  font: 17px/1.45 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  font: 17px/1.5 var(--sans);
+  font-optical-sizing: auto;
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
   overscroll-behavior-y: none;
@@ -60,7 +62,7 @@ body {
 
 [hidden] { display: none !important; }
 
-h1 { font-family: var(--serif); font-size: 1.95rem; font-weight: 600; margin: 0; letter-spacing: -0.015em; line-height: 1.1; }
+h1 { font-family: var(--serif); font-size: 2rem; font-weight: 620; margin: 0; letter-spacing: -0.02em; line-height: 1.1; }
 h2 { font-size: 0.76rem; margin: 0 0 10px; text-transform: uppercase; letter-spacing: 0.11em; color: var(--khaki); font-weight: 700; }
 h3 { font-family: var(--serif); font-size: 1.12rem; font-weight: 600; margin: 22px 0 6px; }
 p { margin: 0 0 10px; }

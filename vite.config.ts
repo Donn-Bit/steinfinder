@@ -27,8 +27,8 @@ export default defineConfig({
         lang: 'de',
         display: 'standalone',
         orientation: 'portrait',
-        background_color: '#e9e1cd',
-        theme_color: '#2b2217',
+        background_color: '#f4eedf',
+        theme_color: '#2a1e11',
         start_url: './',
         scope: './',
         icons: [
@@ -39,7 +39,7 @@ export default defineConfig({
       },
       workbox: {
         // App-Hülle und Datenbank sofort; Modell und Referenzbilder erst auf Wunsch (siehe Offline-Seite).
-        globPatterns: ['**/*.{js,css,html,svg,png,json,bin}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,json,bin,woff2}'],
         globIgnores: ['models/**', 'ort/**', 'refs/**'],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         runtimeCaching: [
