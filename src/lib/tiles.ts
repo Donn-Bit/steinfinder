@@ -106,6 +106,7 @@ function toUnit(p: Record<string, unknown>): Unit {
     name: s('name').trim(), lith: s('lith').trim(), descrip: s('descrip').trim(),
     age: s('age') || s('b_int'), cls: s('lith_class1'), typ: s('lith_type1'),
     color: s('color') || '#bbbbbb', source: s('ref_name') || s('ref_title'),
+    ageTop: Number(p.best_age_top) || 0,
     ageBottom: Number(p.best_age_bottom) || 0,
   };
 }

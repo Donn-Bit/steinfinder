@@ -3,11 +3,12 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { lonLatToTile, tileBounds, pointInRings, priors, unitKind, matchUnit, unitLabel, ageLabel, tilesForBBox, type Rock, type Unit, type GeoContext } from '../../src/lib/geo.ts';
+import { storyAt, ageRange, eraOf } from '../../src/lib/story.ts';
 import { TESTS, rank, nextTest, likelihood, type Evidence } from '../../src/lib/score.ts';
 
 const rocks: Rock[] = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../src/data/rocks.json'), 'utf8'));
 const byId = (id: string) => rocks.find((r) => r.id === id)!;
-const unit = (lith: string, cls = '', typ = '', name = ''): Unit => ({ mapId: Math.random(), name, lith, descrip: '', age: '', cls, typ, color: '#fff', source: '', ageBottom: 0 });
+const unit = (lith: string, cls = '', typ = '', name = ''): Unit => ({ mapId: Math.random(), name, lith, descrip: '', age: '', cls, typ, color: '#fff', source: '', ageTop: 0, ageBottom: 0 });
 const ctxOf = (u: Unit, around: Unit[] = []): GeoContext => ({ samples: [{ unit: u, w: 1 }, ...around.map((x) => ({ unit: x, w: 0.3 }))], center: u, centerKind: unitKind(u), covered: true });
 const top = (ev: Partial<Evidence>, n = 3) => rank(rocks, { prior: null, foto: null, answers: {}, art: 'egal', ...ev }).slice(0, n).map((r) => r.rock.id);
 
@@ -105,4 +106,45 @@ test('Beschriftungen auf Deutsch', () => {
   assert.equal(unitLabel(unit('gneiss and mica schist')), 'Glimmerschiefer');
   assert.equal(ageLabel('Late Triassic'), 'Obertrias');
   assert.equal(ageLabel('Mesozoic'), 'Mesozoikum');
+});
+
+test('Wissen: jeder Eintrag hat Entstehung, Aussage und Fakten', () => {
+  const wissen = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, '../../src/data/wissen.json'), 'utf8'));
+  const rocks: Rock[] = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, '../../src/data/rocks.json'), 'utf8'));
+  for (const r of rocks) {
+    const w = wissen[r.id];
+    assert.ok(w, `Wissen fehlt: ${r.id}`);
+    assert.ok(w.entstehung.length > 40 && w.zeigt.length > 40, r.id);
+    assert.ok(w.fakten.length >= 2, r.id);
+  }
+  assert.equal(Object.keys(wissen).length, rocks.length);
+});
+
+test('Fundort-Geschichte: Alter und Zeitabschnitt aus der Karteneinheit', () => {
+  const rocks: Rock[] = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, '../../src/data/rocks.json'), 'utf8'));
+  const by = (id: string) => rocks.find((r) => r.id === id)!;
+  const kalk = { ...unit('limestone', 'sedimentary', 'carbonate'), age: 'Middle Triassic', ageTop: 237, ageBottom: 247 };
+  const ctxKalk: GeoContext = { samples: [{ unit: kalk, w: 1 }], center: kalk, centerKind: 'fels', covered: true };
+  assert.equal(ageRange(kalk), 'vor rund 247 bis 237 Millionen Jahren');
+  assert.equal(eraOf(kalk)!.name, 'Trias');
+  const s = storyAt(by('kalkstein'), ctxKalk)!;
+  assert.equal(s.passt, 'ja');
+  assert.match(s.ort, /247 bis 237/);
+  assert.match(s.zeit, /Schelfmeer/);
+  // Granit ist im Kalk nicht verzeichnet.
+  assert.equal(storyAt(by('granit'), ctxKalk)!.passt, 'nein');
+  // Moräne am Standpunkt, Granit in der Umgebung.
+  const mor = { ...unit('moraine', 'sedimentary'), ageTop: 0, ageBottom: 0.1 };
+  const gra = { ...unit('granite', 'plutonic', 'plutonic'), ageTop: 300, ageBottom: 320 };
+  const ctxMor: GeoContext = { samples: [{ unit: mor, w: 1 }, { unit: gra, w: 0.3 }], center: mor, centerKind: 'locker', covered: true };
+  const g = storyAt(by('granit'), ctxMor)!;
+  assert.equal(g.passt, 'umgebung');
+  assert.match(g.zeit, /variszisch/);
+  const k = storyAt(by('kalkstein'), ctxMor)!;
+  assert.equal(k.passt, 'nein');
+  assert.match(k.ort, /Gletscher/);
+  assert.equal(storyAt(by('granit'), null), null);
+  // Weite Altersangaben werden nur dem Erdzeitalter zugeordnet, sehr weite gar nicht.
+  assert.equal(eraOf({ ...kalk, ageTop: 66, ageBottom: 252 })!.name, 'Mesozoikum');
+  assert.equal(eraOf({ ...kalk, ageTop: 2, ageBottom: 540 }), null);
 });

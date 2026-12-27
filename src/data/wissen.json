@@ -1,0 +1,247 @@
+{
+  "kalkstein": {
+    "entstehung": "Kalkstein entsteht im Meer aus den Schalen und Skeletten von Lebewesen: Korallen, Algen, Muscheln und winzigem Plankton. Der Kalkschlamm wird überdeckt, entwässert und verfestigt sich über Jahrmillionen zu Stein.",
+    "zeigt": "Ein warmes, meist flaches Meer mit reichem Leben. Wo heute Kalkwände stehen, lag einst ein tropischer Meeresboden.",
+    "fakten": ["Die Kalkalpen bestehen aus Meeresablagerungen, die bis zu mehrere Kilometer mächtig sind.", "Regenwasser löst Kalk langsam auf: So entstehen Karren, Dolinen und Höhlensysteme.", "Viele Kalksteine enthalten Fossilien, die das Alter der Schicht verraten."]
+  },
+  "dolomit": {
+    "entstehung": "Dolomit entsteht meist aus Kalkschlamm, in den magnesiumreiches Meerwasser eindringt. Dabei wird ein Teil des Calciums durch Magnesium ersetzt, typischerweise in flachen, stark verdunstenden Lagunen und Wattflächen.",
+    "zeigt": "Flaches, zeitweise übersalzenes Meer mit starker Verdunstung, also ein heißes Klima.",
+    "fakten": ["Benannt nach dem Franzosen Déodat de Dolomieu, der das Gestein 1791 in Südtirol beschrieb.", "Der Hauptdolomit der Nordalpen entstand in einem riesigen Wattenmeer, in dem man Dinosaurierfährten gefunden hat.", "Dolomit zerbricht spröde in kleine Stücke, deshalb liegen unter Dolomitwänden besonders große Schutthalden."]
+  },
+  "mergel": {
+    "entstehung": "Mergel lagert sich ab, wo sich Kalkschlamm aus dem Meer mit Tontrübe vom Festland mischt. Das geschieht in ruhigerem, oft etwas tieferem Wasser abseits der Riffe.",
+    "zeigt": "Ein Meeresbecken mit Zufuhr von Festlandsmaterial. Wechsel von Kalk- und Mergelbänken spiegeln oft Klimaschwankungen wider.",
+    "fakten": ["Mergel ist der klassische Rohstoff für Zement.", "Mergelhänge sind wasserstauend und rutschgefährdet, auf ihnen liegen aber oft die saftigsten Almwiesen.", "Im Gelände bildet Mergel weiche Mulden zwischen harten Kalkrippen."]
+  },
+  "rotkalk": {
+    "entstehung": "Roter Knollenkalk entstand auf untermeerischen Schwellen, auf denen sich extrem wenig Sediment ablagerte: oft nur wenige Millimeter in tausend Jahren. Eisenoxid färbt ihn rot, die Knollen entstanden durch teilweise Auflösung am Meeresboden.",
+    "zeigt": "Ein absinkender Meeresboden weit weg von der Küste. Das flache Riffmeer war zerbrochen und abgetaucht.",
+    "fakten": ["Wegen der geringen Ablagerung liegen Ammoniten aus Hunderttausenden Jahren dicht beieinander.", "Adneter Rotkalk schmückt den Salzburger Dom und viele Barockkirchen.", "In den Südalpen heißt das Gestein Ammonitico Rosso."]
+  },
+  "sandstein": {
+    "entstehung": "Sandstein ist verfestigter Sand. Flüsse, Wind oder Meeresströmungen lagern die Körner ab, später verkittet ausgefälltes Bindemittel aus Kalk, Kieselsäure oder Ton sie zu Gestein.",
+    "zeigt": "Abtragung eines Gebirges oder Festlands in der Nähe. Rote Sandsteine deuten auf trockenes Festlandsklima, graugrüne auf Ablagerung im Meer.",
+    "fakten": ["Rippelmarken und Schrägschichtung zeigen die damalige Strömungsrichtung.", "Die Sandsteine der Molasse sind der Abtragungsschutt der aufsteigenden Alpen.", "In Flyschsandsteinen findet man Fließmarken von Trübeströmen der Tiefsee."]
+  },
+  "grauwacke": {
+    "entstehung": "Grauwacke entsteht aus Schlammlawinen, die an einem untermeerischen Hang abrutschen und als Trübestrom in die Tiefsee rauschen. Sand, Ton und Gesteinssplitter setzen sich unsortiert ab.",
+    "zeigt": "Ein tiefes Meeresbecken vor einem aktiven Gebirge oder Kontinentalrand.",
+    "fakten": ["Die Grauwackenzone der Ostalpen gab dem Gestein hier seinen Namen und ist reich an Erzen.", "Die Ablagerungen gehören zu den ältesten Sedimenten der Alpen.", "Jede Bank wird nach oben feiner, weil grobe Körner zuerst absinken."]
+  },
+  "konglomerat": {
+    "entstehung": "Konglomerat ist verfestigter Flussschotter. Die Gerölle wurden im Wasser gerundet, als Schwemmfächer abgelagert und später durch Kalk oder Sand verkittet.",
+    "zeigt": "Ein kräftiger Fluss und ein nahes Hochgebirge, das gerade abgetragen wird.",
+    "fakten": ["Die Nagelfluh am Alpenrand besteht aus Schutt der jungen Alpen: An den Geröllen lässt sich ablesen, welche Gesteine damals oben lagen.", "Der Name kommt von den Geröllen, die wie Nagelköpfe aus der Wand schauen.", "Rigi und Napf sind riesige versteinerte Schwemmfächer."]
+  },
+  "brekzie": {
+    "entstehung": "Brekzie entsteht, wenn eckiger Gesteinsschutt ohne langen Transport liegen bleibt und verkittet wird: am Fuß von Felswänden, an Riffhängen oder entlang von Störungen, an denen Gestein zerrieben wurde.",
+    "zeigt": "Ein Ereignis ganz in der Nähe: Felssturz, Riffabbruch oder tektonische Bewegung. Die Bruchstücke stammen meist aus direkter Umgebung.",
+    "fakten": ["Die Höttinger Brekzie bei Innsbruck liegt zwischen zwei Moränen und bewies im 19. Jahrhundert, dass es mehrere Eiszeiten gab.", "Tektonische Brekzien markieren die Bewegungsbahnen der Alpendecken.", "Viele Kirchenportale in Tirol sind aus Brekzie gearbeitet."]
+  },
+  "tonstein": {
+    "entstehung": "Tonstein ist verfestigter Schlamm. Feinste Tonteilchen sinken nur in ruhigem Wasser ab, in Seen, Lagunen oder tiefen Meeresbecken, und werden durch die Auflast zusammengepresst.",
+    "zeigt": "Stilles Wasser ohne Strömung. Schwarze Farbe deutet auf Sauerstoffmangel am Grund, rote auf Ablagerung an Land.",
+    "fakten": ["Tonsteine erhalten Fossilien besonders fein, bis hin zu Fischschuppen und Pflanzenblättern.", "Sie stauen Wasser: An ihrer Oberkante treten häufig Quellen aus.", "Unter hohem Druck wird aus Tonstein erst Tonschiefer, dann Phyllit und schließlich Glimmerschiefer."]
+  },
+  "radiolarit": {
+    "entstehung": "Radiolarit besteht aus den Kieselskeletten von Radiolarien, einzelligem Plankton. Er bildet sich in der Tiefsee unterhalb der Tiefe, in der sich Kalk auflöst, sodass nur Kieselschlamm übrig bleibt.",
+    "zeigt": "Tiefsee, mehrere Kilometer unter dem Meeresspiegel. Ein Stück Radiolarit auf dem Berg ist ein Stück Ozeanboden.",
+    "fakten": ["Schon Steinzeitmenschen bauten Hornstein in den Alpen ab und fertigten daraus Klingen.", "Ein Zentimeter Radiolarit braucht mehrere Tausend Jahre.", "Radiolarit liegt oft direkt auf den Basalten und Serpentiniten ehemaliger Ozeankruste."]
+  },
+  "gips": {
+    "entstehung": "Gips und Anhydrit sind Eindampfungsgesteine. Sie fallen aus, wenn Meerwasser in abgeschnürten Lagunen bei heißem Klima verdunstet. Anhydrit wandelt sich nahe der Oberfläche durch Wasseraufnahme in Gips um.",
+    "zeigt": "Wüstenklima und eine flache, vom offenen Meer fast abgetrennte Salzpfanne.",
+    "fakten": ["Zusammen mit Gips kommt oft Steinsalz vor: Hallstatt, Hallein und Hall verdanken ihm ihre Namen.", "Gipsschichten wirkten bei der Alpenbildung als Schmiermittel, auf dem ganze Decken verschoben wurden.", "Gips löst sich rasch in Wasser, deshalb entstehen Einsturztrichter."]
+  },
+  "rauwacke": {
+    "entstehung": "Rauwacke entsteht aus Dolomit, der mit Gips wechsellagerte. Bei der Gebirgsbildung wurde die Schicht zerbrochen, später löste Wasser den Gips heraus und hinterließ das löchrige Gerüst.",
+    "zeigt": "Eine ehemalige Gipsschicht und sehr oft eine tektonische Bewegungsbahn: Hier ist eine Gesteinsdecke über die andere geglitten.",
+    "fakten": ["Geologen nutzen Rauwacke als Leithorizont, um Deckengrenzen zu kartieren.", "Tunnelbauer fürchten sie, weil sie Wasser führt und nachbricht.", "Das französische Wort dafür ist Cornieule."]
+  },
+  "kalktuff": {
+    "entstehung": "Kalktuff ist ein junges Gestein. Kalkreiches Quellwasser verliert an der Luft Kohlendioxid, der gelöste Kalk fällt aus und überkrustet Moose, Blätter und Zweige.",
+    "zeigt": "Eine kalkreiche Quelle, die hier austritt oder früher austrat. Das Wasser hat seinen Kalk aus dem Gebirge darüber gelöst.",
+    "fakten": ["Kalktuff wächst sichtbar: an aktiven Quellen mehrere Millimeter pro Jahr.", "Frisch gebrochen ist er weich und sägbar, an der Luft härtet er aus. Viele romanische Kirchen sind daraus gebaut.", "Die eingeschlossenen Pflanzenreste verraten das Klima der Entstehungszeit."]
+  },
+  "granit": {
+    "entstehung": "Granit erstarrt aus kieselsäurereicher Schmelze tief in der Erdkruste, in mehreren Kilometern Tiefe. Weil das Magma dort sehr langsam abkühlt, wachsen die Kristalle mit bloßem Auge sichtbar groß.",
+    "zeigt": "Die Wurzel eines alten Gebirges. Dass der Granit heute an der Oberfläche liegt, bedeutet: Mehrere Kilometer Gestein darüber wurden abgetragen.",
+    "fakten": ["Die meisten Granite der Alpen sind rund 300 Millionen Jahre alt und damit viel älter als die Alpen selbst.", "Im Aar- und Mont-Blanc-Massiv wurde alter Granit bei der Alpenbildung wieder nach oben gepresst.", "In seinen Klüften wachsen die berühmten Bergkristalle."]
+  },
+  "tonalit": {
+    "entstehung": "Tonalit erstarrt wie Granit in der Tiefe, aus einer Schmelze mit weniger Kalium. Solche Schmelzen entstehen typischerweise, wenn eine Erdplatte unter eine andere abtaucht.",
+    "zeigt": "Aufgeschmolzene Kruste über einer abtauchenden Platte. In den Alpen markiert Tonalit die Endphase der Kollision von Europa und Adria.",
+    "fakten": ["Die Tonalite von Adamello, Bergell und Rieserferner sind mit 42 bis 30 Millionen Jahren die jüngsten großen Tiefengesteine der Alpen.", "Sie reihen sich entlang der Periadriatischen Naht auf, der Grenze zwischen Nord- und Südalpen.", "Der Name stammt vom Tonalepass am Adamello."]
+  },
+  "diorit": {
+    "entstehung": "Diorit erstarrt in der Tiefe aus einer Schmelze, die zwischen Granit und Gabbro liegt. Er entsteht oft am Rand größerer Magmenkörper oder über abtauchenden Platten.",
+    "zeigt": "Magmatische Aktivität in der tieferen Kruste. Diorit begleitet häufig Tonalit- und Gabbrokörper.",
+    "fakten": ["Schon die alten Ägypter schätzten Diorit wegen seiner Härte für Statuen.", "Der Klausener Diorit in Südtirol wurde als Pflasterstein bis nach Wien geliefert.", "Im Gelände wittert er zu rundlichen Blöcken ab."]
+  },
+  "gabbro": {
+    "entstehung": "Gabbro erstarrt aus basaltischer Schmelze in der Tiefe. Er bildet den unteren Teil der Ozeankruste, einige Kilometer unter dem Meeresboden.",
+    "zeigt": "Ehemalige Ozeankruste. Gabbro in den Alpen stammt meist vom Boden des Ozeans, der einst zwischen Europa und Afrika lag.",
+    "fakten": ["Der Allalin-Gabbro aus dem Saastal wurde vom Eis bis ins Mittelland verfrachtet und dient als Leitgeschiebe.", "Bei der Alpenbildung tauchte der Gabbro tief ab und wurde teilweise zu Eklogit.", "Gabbro, Basalt und Serpentinit zusammen nennt man Ophiolith."]
+  },
+  "basalt": {
+    "entstehung": "Basalt erstarrt aus dünnflüssiger Lava an der Oberfläche oder am Meeresboden. Unter Wasser bilden sich dabei kissenförmige Wülste, weil die Lava außen sofort abschreckt.",
+    "zeigt": "Vulkanismus. Kissenlava belegt einen Ausbruch am Meeresgrund, in den Alpen meist am Boden des verschwundenen Penninischen Ozeans.",
+    "fakten": ["Fast alle Basalte der Alpen sind umgewandelt und deshalb grünlich statt schwarz.", "In den Dolomiten liegen Basalte zwischen den Riffen: Dort brachen vor rund 235 Millionen Jahren Vulkane im Meer aus.", "Mit Calcit oder Zeolith gefüllte Gasblasen heißen Mandeln."]
+  },
+  "rhyolith": {
+    "entstehung": "Rhyolith ist das vulkanische Gegenstück zum Granit. Die zähe, gasreiche Schmelze bricht explosiv aus: Glutwolken aus Asche und Bims verschweißen zu mächtigen Decken.",
+    "zeigt": "Gewaltige Vulkanausbrüche an Land. Die Einsprenglinge wuchsen schon in der Magmakammer, die dichte Grundmasse erstarrte beim Ausbruch.",
+    "fakten": ["Die Bozner Quarzporphyr-Platte ist bis zu 4 Kilometer mächtig und entstand vor rund 285 bis 274 Millionen Jahren.", "Sie gehört zu einem der größten Vulkangebiete Europas im Perm.", "Die Lauben von Bozen und viele Südtiroler Pflaster sind aus Porphyr."]
+  },
+  "tuff": {
+    "entstehung": "Tuff ist verfestigte Vulkanasche. Bei explosiven Ausbrüchen ausgeworfenes Material regnet ab, an Land oder ins Meer, und wird später zu Gestein.",
+    "zeigt": "Einen Vulkanausbruch in der Umgebung. Ascheschichten sind Zeitmarken, weil sie in sehr kurzer Zeit über große Flächen fallen.",
+    "fakten": ["Die grüne Pietra verde der Dolomiten ist Vulkanasche, die in das Triasmeer fiel.", "Aus Tuffen lässt sich das Alter von Schichten besonders genau bestimmen.", "Vulkanischer Tuff hat mit Kalktuff nur den Namen gemeinsam."]
+  },
+  "pegmatit": {
+    "entstehung": "Pegmatit kristallisiert aus dem letzten, wasserreichen Rest einer Granitschmelze. Das Wasser macht die Schmelze dünnflüssig, sodass wenige Kristalle sehr groß wachsen können. Sie dringt als Gang in Spalten des Nebengesteins.",
+    "zeigt": "Einen Granitkörper in der Nähe oder aufgeschmolzene Gesteine in der Tiefe. Pegmatit sammelt seltene Elemente an.",
+    "fakten": ["In Pegmatiten der Koralpe liegt eines der größten Lithiumvorkommen Europas.", "Glimmertafeln aus Pegmatit dienten früher als hitzefestes Fensterglas für Öfen.", "Viele Pegmatite der Ostalpen sind rund 270 Millionen Jahre alt."]
+  },
+  "peridotit": {
+    "entstehung": "Peridotit ist das Gestein des oberen Erdmantels. Er entsteht nicht in der Kruste, sondern wird als fester Span aus mehr als 30 Kilometern Tiefe bei der Gebirgsbildung nach oben geschuppt.",
+    "zeigt": "Ein Stück Erdmantel an der Oberfläche. Das gelingt nur an großen Plattengrenzen.",
+    "fakten": ["In der Ivrea-Zone im Piemont kann man vom Krustengestein bis in den Erdmantel wandern.", "Auf Peridotit wächst wenig: Der Boden ist arm an Nährstoffen und reich an Nickel und Chrom.", "Mit Wasser wandelt sich Peridotit zu Serpentinit um."]
+  },
+  "gneis": {
+    "entstehung": "Gneis entsteht, wenn Granit oder Sedimentgestein tief in ein Gebirge versenkt wird. Bei über 500 Grad und hohem Druck regeln sich die Minerale ein und ordnen sich zu hellen und dunklen Lagen.",
+    "zeigt": "Dieses Gestein war einmal 15 bis 30 Kilometer tief in der Erdkruste. Augengneis verrät einen Granit als Ausgangsgestein.",
+    "fakten": ["Viele Gneise der Alpen wurden zweimal umgewandelt: bei der variszischen Gebirgsbildung vor rund 330 Millionen Jahren und erneut bei der Alpenbildung.", "Tessiner Gneis lässt sich in große Platten spalten und deckt dort traditionell die Dächer.", "Die Richtung der Bänderung zeigt, wie das Gestein verformt wurde."]
+  },
+  "glimmerschiefer": {
+    "entstehung": "Glimmerschiefer entsteht aus Tonstein, der bei der Gebirgsbildung in 15 bis 25 Kilometer Tiefe gerät. Die Tonminerale wachsen bei rund 500 Grad zu sichtbaren Glimmerblättchen, die sich quer zum Druck einregeln.",
+    "zeigt": "Ein ehemaliger Meeresschlamm, der tief versenkt und kräftig verformt wurde. Granat darin belegt mittlere bis hohe Temperaturen.",
+    "fakten": ["Aus den Mineralen im Glimmerschiefer lässt sich berechnen, wie tief und wie heiß das Gestein war.", "Granate aus dem Zillertal und von Radenthein wurden früher als Schmuck- und Schleifmittel abgebaut.", "Die gefältelten Flächen zeigen oft mehrere Verformungsphasen übereinander."]
+  },
+  "phyllit": {
+    "entstehung": "Phyllit entsteht aus Tonstein bei schwacher Umwandlung, bei etwa 300 bis 400 Grad. Die neu gewachsenen Glimmer sind noch zu klein, um sie einzeln zu sehen, und geben nur den seidigen Glanz.",
+    "zeigt": "Mäßig tiefe Versenkung, etwa 10 bis 15 Kilometer. Phyllit steht zwischen Tonschiefer und Glimmerschiefer.",
+    "fakten": ["Quarzphyllite bilden weite Teile der sanft gerundeten Tuxer und Kitzbüheler Alpen.", "Phyllithänge neigen zu tiefgründigen, langsamen Rutschungen.", "Die weißen Quarzlinsen wurden bei der Umwandlung aus dem Gestein ausgeschwitzt."]
+  },
+  "tonschiefer": {
+    "entstehung": "Tonschiefer entsteht aus Tonstein durch seitlichen Druck bei beginnender Umwandlung. Die Tonplättchen drehen sich quer zum Druck, sodass das Gestein in ebene Platten spaltet, oft schräg zur ursprünglichen Schichtung.",
+    "zeigt": "Ruhiges, tiefes Wasser bei der Ablagerung und später Einengung durch Gebirgsbildung.",
+    "fakten": ["Im Glarner Schiefer fand man berühmte Fischfossilien aus dem Oligozän.", "Die Schieferung zeigt die Richtung der Einengung an, nicht die der Schichtung.", "Dachschiefer wurde in den Alpen jahrhundertelang im Untertagebau gewonnen."]
+  },
+  "kalkglimmerschiefer": {
+    "entstehung": "Kalkglimmerschiefer entstand aus Mergel und kalkigem Tiefseeschlamm, die im Penninischen Ozean abgelagert und bei der Alpenbildung versenkt und umgewandelt wurden.",
+    "zeigt": "Ein ehemaliges Ozeanbecken zwischen Europa und Adria. Wo Bündnerschiefer ansteht, lag einst offenes Meer.",
+    "fakten": ["Die Ablagerungen waren ursprünglich mehrere Kilometer mächtig.", "Der Großglockner steht auf Gesteinen dieses Ozeans.", "Das weiche Gestein verwittert zu fruchtbaren Böden und trägt artenreiche Bergwiesen."]
+  },
+  "marmor": {
+    "entstehung": "Marmor ist umgewandelter Kalkstein oder Dolomit. Bei hohem Druck und hoher Temperatur wachsen die winzigen Calcitkörner zu sichtbaren Kristallen zusammen, Fossilien und Schichtung verschwinden dabei.",
+    "zeigt": "Ein ehemaliges Kalkmeer, das tief in ein Gebirge versenkt wurde.",
+    "fakten": ["Laaser Marmor aus dem Vinschgau ist besonders wetterfest und wurde weltweit verbaut.", "Reiner Marmor ist weiß, Bänder und Flammen stammen von Ton, Graphit oder Eisen.", "Im Handel heißt jeder polierbare Kalkstein Marmor, in der Geologie nur der umgewandelte."]
+  },
+  "quarzit": {
+    "entstehung": "Quarzit entsteht aus reinem Quarzsandstein. Unter Druck und Hitze verwachsen die Sandkörner so fest, dass das Gestein quer durch die Körner bricht.",
+    "zeigt": "Ein ehemaliger Strand, eine Düne oder ein Flussbett aus fast reinem Quarzsand.",
+    "fakten": ["Quarzit ist eines der widerstandsfähigsten Gesteine und bildet oft markante Rippen und Gipfel.", "Viele alpine Quarzite waren Küstensande der frühen Trias.", "Zwei Quarzitstücke aneinandergeschlagen geben Funken und riechen leicht verbrannt."]
+  },
+  "amphibolit": {
+    "entstehung": "Amphibolit entsteht aus Basalt oder Gabbro bei mittleren bis hohen Temperaturen, etwa 550 bis 700 Grad. Dabei wachsen Hornblende und Plagioklas.",
+    "zeigt": "Ehemaliger Vulkanismus und danach tiefe Versenkung, 15 bis 30 Kilometer.",
+    "fakten": ["Viele Amphibolite der Ostalpen waren Ozeanboden eines Meeres, das lange vor den Alpen existierte.", "Das zähe Gestein ist begehrt als Gleisschotter und Straßenbaustoff.", "Im Habachtal liegt in Begleitgesteinen der Amphibolite das bekannteste Smaragdvorkommen Europas."]
+  },
+  "gruenschiefer": {
+    "entstehung": "Grünschiefer entsteht aus Basalt bei schwacher Umwandlung, etwa 300 bis 450 Grad. Die grünen Minerale Chlorit, Epidot und Aktinolith geben ihm die Farbe.",
+    "zeigt": "Ehemalige Lava, in den Alpen meist vom Boden des Penninischen Ozeans, die nur mäßig tief versenkt wurde.",
+    "fakten": ["Nach diesem Gestein ist ein ganzer Umwandlungsbereich benannt, die Grünschieferfazies.", "Der Gipfel des Großglockners besteht aus Prasinit, einem Grünschiefer.", "Mit dem Gestein treten oft Kupfer- und Kieserze auf."]
+  },
+  "serpentinit": {
+    "entstehung": "Serpentinit entsteht, wenn Meerwasser in Peridotit des Erdmantels eindringt. Der Olivin nimmt Wasser auf und wandelt sich in weiche Serpentinminerale um, meist direkt am Ozeanboden.",
+    "zeigt": "Erdmantel, der einmal am Grund eines Ozeans lag. In den Alpen ist das der verschwundene Penninische Ozean.",
+    "fakten": ["Beim Umwandeln entsteht Magnetit, deshalb lenkt Serpentinit oft die Kompassnadel ab.", "Auf Serpentinit wächst eine eigene, karge Pflanzenwelt mit Spezialisten.", "Faserige Adern können Asbest sein: besser nicht daran sägen oder schleifen."]
+  },
+  "speckstein": {
+    "entstehung": "Speckstein entsteht, wenn heiße, kohlendioxidreiche Wässer durch Serpentinit oder Peridotit strömen. Dabei bildet sich Talk, das weichste aller Minerale.",
+    "zeigt": "Ehemaliges Mantelgestein und kräftige Durchströmung mit heißen Wässern, meist an Störungen oder am Rand von Serpentinitkörpern.",
+    "fakten": ["Speckstein ist feuerfest und speichert Wärme, daher die Lavez-Töpfe und Öfen aus dem Tessin und Veltlin.", "Schon in der Römerzeit wurden in den Alpen Gefäße daraus gedrechselt.", "Am Rand der Vorkommen wachsen oft schöne Aktinolith- und Magnetitkristalle."]
+  },
+  "eklogit": {
+    "entstehung": "Eklogit entsteht aus Basalt oder Gabbro bei extremem Druck in 50 bis über 80 Kilometern Tiefe, wenn Ozeankruste unter einen Kontinent abtaucht.",
+    "zeigt": "Dieses Gestein war tiefer als jedes andere an der Oberfläche und kam wieder herauf. Es beweist, dass hier eine Platte abgetaucht ist.",
+    "fakten": ["Eklogit wurde 1822 an Gesteinen der Saualpe und Koralpe erstmals beschrieben.", "Er ist dichter als der Erdmantel: Sein Gewicht zieht abtauchende Platten in die Tiefe.", "Beim Aufstieg wandelt er sich am Rand oft zu Amphibolit zurück."]
+  },
+  "migmatit": {
+    "entstehung": "Migmatit entsteht, wenn Gneis so heiß wird, dass er zu schmelzen beginnt, bei über 650 Grad. Die hellen Lagen waren Schmelze, die dunklen blieben fest.",
+    "zeigt": "Die heißesten Bereiche eines Gebirges, an der Grenze zwischen Umwandlung und Aufschmelzung. Hier begann die Entstehung von Granit.",
+    "fakten": ["Der Name bedeutet Mischgestein.", "Im Tessin lässt sich verfolgen, wie Gneis nach Süden immer stärker aufschmilzt.", "Die wirren Falten entstanden, weil das Gestein zäh wie Honig floss."]
+  },
+  "bergkristall": {
+    "entstehung": "Bergkristalle wachsen in Zerrklüften. Als die Alpen gehoben wurden, rissen Spalten auf, in denen über 300 Grad heißes Wasser zirkulierte. Es löste Kieselsäure aus dem Nebengestein und setzte sie beim Abkühlen als Quarz ab.",
+    "zeigt": "Dehnung des Gesteins bei der Hebung der Alpen. Rauchquarz verrät natürliche Strahlung aus dem Granit, die den Kristall über Jahrmillionen gebräunt hat.",
+    "fakten": ["Die meisten alpinen Bergkristalle sind 20 bis 10 Millionen Jahre alt.", "Ein großer Kristall wuchs über Hunderttausende Jahre.", "Berufsmäßige Kristallsucher heißen in der Schweiz Strahler.", "Je höher der Fundort im Aarmassiv, desto dunkler der Rauchquarz."]
+  },
+  "calcit": {
+    "entstehung": "Calcit fällt aus kalkhaltigem Wasser aus: in Klüften und Adern, in Hohlräumen von Vulkangesteinen und als Tropfstein in Höhlen. Das Wasser hat den Kalk zuvor aus dem umgebenden Gestein gelöst.",
+    "zeigt": "Wasser, das durch Kalkgestein geflossen ist. Weiße Adern im grauen Kalk sind verheilte Risse aus der Zeit der Gebirgsbildung.",
+    "fakten": ["Calcit hat über 800 bekannte Kristallformen, mehr als jedes andere Mineral.", "Durch klaren Calcit erscheint Schrift doppelt.", "Tropfsteine wachsen meist nur Bruchteile eines Millimeters pro Jahr."]
+  },
+  "feldspat": {
+    "entstehung": "Feldspat kristallisiert aus Schmelzen und ist Hauptbestandteil von Granit und Gneis. In alpinen Zerrklüften wächst er als klarer Adular oder weißer Albit aus heißem Wasser.",
+    "zeigt": "Im Gestein: magmatische oder umgewandelte Herkunft. In der Kluft: heißes Wasser bei der Hebung der Alpen.",
+    "fakten": ["Feldspäte sind die häufigsten Minerale der Erdkruste und stellen etwa die Hälfte ihres Volumens.", "Adular ist nach den Adula-Alpen in Graubünden benannt.", "Verwittert Feldspat, entsteht Ton und daraus Porzellanerde."]
+  },
+  "glimmer": {
+    "entstehung": "Glimmer wächst bei der Umwandlung von Tongesteinen und kristallisiert in Graniten und Pegmatiten. Der schichtige Kristallbau lässt ihn in hauchdünne Blättchen spalten.",
+    "zeigt": "Umwandlung unter Druck oder magmatische Herkunft. Die Größe der Blättchen steigt mit der Temperatur.",
+    "fakten": ["Aus Glimmer lässt sich das Alter der Umwandlung bestimmen, denn er speichert radioaktive Zerfallsprodukte.", "Muskovit war als Moskauer Glas ein früher Fensterersatz.", "Grüner Fuchsit verdankt seine Farbe Chrom."]
+  },
+  "chlorit": {
+    "entstehung": "Chlorit bildet sich bei niedrigen Temperaturen aus dunklen Mineralen wie Biotit und Hornblende. In Klüften setzt er sich als letztes Mineral ab und überpudert die älteren Kristalle.",
+    "zeigt": "Schwache Umwandlung oder späte, abkühlende Wässer. Chlorit auf einem Bergkristall heißt: Die Kluft wurde danach nicht mehr gestört.",
+    "fakten": ["Der Name kommt vom griechischen Wort für grün.", "Strahler graben im Chloritsand, weil darin oft lose Kristalle liegen.", "Chlorit gibt den Grünschiefern die Farbe."]
+  },
+  "granat": {
+    "entstehung": "Granat wächst bei der Gesteinsumwandlung, wenn Tongesteine oder Basalte hohem Druck und Temperaturen über 450 Grad ausgesetzt sind. Der Kristall wächst im festen Gestein und drängt die Umgebung beiseite.",
+    "zeigt": "Mittlere bis hohe Umwandlung, mindestens 15 Kilometer Tiefe.",
+    "fakten": ["Granate zeichnen wie Baumringe ihre Wachstumsgeschichte auf: Der Kern ist älter als der Rand.", "Am Granatenkogel im Ötztal wurden die Kristalle zentnerweise für Schmuck gesammelt.", "Weil er so hart ist, dient Granat als Schleifmittel beim Wasserstrahlschneiden."]
+  },
+  "pyrit": {
+    "entstehung": "Pyrit bildet sich überall, wo Eisen und Schwefel ohne Sauerstoff zusammenkommen: im Faulschlamm am Meeresgrund, bei der Gesteinsumwandlung und aus heißen Erzlösungen.",
+    "zeigt": "Sauerstoffarme Bedingungen. In dunklen Schiefern verrät er einen schlecht durchlüfteten Meeresboden.",
+    "fakten": ["Der Name kommt vom griechischen Wort für Feuer: Pyrit schlägt Funken und diente als Feuerzeug.", "Als Katzengold hat er schon viele Goldsucher genarrt.", "An der Luft verwittert er zu Rost und Schwefelsäure, daher die braunen Flecken um die Würfel."]
+  },
+  "magnetit": {
+    "entstehung": "Magnetit kristallisiert in dunklen Tiefengesteinen und entsteht bei der Umwandlung eisenreicher Gesteine. Besonders viel bildet sich, wenn Peridotit zu Serpentinit wird.",
+    "zeigt": "Eisenreiches Ausgangsgestein, in den Alpen meist ehemalige Ozeankruste oder Erdmantel.",
+    "fakten": ["Magnetit ist das am stärksten magnetische natürliche Mineral.", "Die Körner speichern die Richtung des Erdmagnetfelds zur Zeit ihrer Entstehung. So ließ sich die Wanderung der Kontinente nachweisen.", "In Cogne im Aostatal wurde Magnetit bis 1979 auf 2500 Metern Höhe abgebaut."]
+  },
+  "haematit": {
+    "entstehung": "Hämatit entsteht, wo Eisen mit Sauerstoff reagiert: bei der Verwitterung, in roten Sedimenten und aus heißen Wässern. In alpinen Klüften wächst er in dünnen Tafeln zu Eisenrosen.",
+    "zeigt": "Sauerstoffreiche Bedingungen. Fein verteilt färbt er Sandsteine und Kalke rot.",
+    "fakten": ["Der Name bedeutet Blutstein, wegen des roten Strichs.", "Eisenrosen vom Gotthard zählen zu den begehrtesten Stufen der Alpen.", "Als roter Ocker ist Hämatit das älteste Farbpigment der Menschheit."]
+  },
+  "epidot": {
+    "entstehung": "Epidot bildet sich bei schwacher bis mittlerer Umwandlung kalkhaltiger Vulkangesteine und wächst in Klüften aus heißem Wasser.",
+    "zeigt": "Ehemalige Basalte oder Gabbros und Durchströmung mit heißen Wässern.",
+    "fakten": ["Die Knappenwand im Untersulzbachtal lieferte ab 1865 die besten Epidotkristalle der Welt.", "Je nach Blickrichtung erscheint ein Kristall grün, braun oder gelb.", "Die typische Farbe heißt nach der Pistazie auch Pistazit."]
+  },
+  "aktinolith": {
+    "entstehung": "Aktinolith entsteht bei schwacher bis mittlerer Umwandlung magnesiumreicher Gesteine. Die schönsten Kristalle wachsen am Rand von Serpentinit- und Talkkörpern, wo zwei unterschiedliche Gesteine miteinander reagieren.",
+    "zeigt": "Eine Reaktionszone zwischen Mantelgestein und Nebengestein.",
+    "fakten": ["Der Name bedeutet Strahlstein, wegen der strahligen Büschel.", "Dicht verfilzter Aktinolith ist Nephrit, eine der beiden Jade-Arten.", "Die feinfaserige Form Amiant zählt zu den Asbesten."]
+  },
+  "turmalin": {
+    "entstehung": "Turmalin kristallisiert aus borreichen Restschmelzen in Pegmatiten und wächst bei der Umwandlung borhaltiger Tongesteine.",
+    "zeigt": "Einen Pegmatit oder Granit in der Nähe. Bor reichert sich erst ganz am Ende der Kristallisation an.",
+    "fakten": ["Erwärmt oder gerieben lädt sich Turmalin elektrisch auf und zieht Asche an.", "Schwarzer Turmalin heißt Schörl, ein alter Bergmannsname.", "Die gleichmäßige Längsstreifung ist das beste Erkennungsmerkmal."]
+  },
+  "disthen": {
+    "entstehung": "Disthen wächst bei der Umwandlung aluminiumreicher Tongesteine unter hohem Druck.",
+    "zeigt": "Hohen Druck, also große Tiefe. Disthen, Andalusit und Sillimanit haben dieselbe Zusammensetzung und verraten als Trio Druck und Temperatur.",
+    "fakten": ["Der Name bedeutet zweifache Härte: längs weicher als quer.", "Die Stufen von der Alpe Sponda im Tessin, blauer Disthen neben braunem Staurolith, sind weltbekannt.", "Aus Disthen werden feuerfeste Keramiken hergestellt."]
+  },
+  "fluorit": {
+    "entstehung": "Fluorit scheidet sich aus heißen, fluorhaltigen Wässern ab: in Erzgängen, in Hohlräumen von Kalk und Dolomit und in den Klüften der Granitmassive.",
+    "zeigt": "Heiße Wässer, die durch Granit oder entlang von Störungen aufgestiegen sind.",
+    "fakten": ["Rosa Oktaeder aus dem Mont-Blanc- und Aarmassiv gehören zu den teuersten Mineralen der Alpen.", "Fluorit gab der Fluoreszenz ihren Namen: Viele Stücke leuchten unter UV-Licht.", "Er dient als Flussmittel in der Stahlherstellung, daher der Name Flussspat."]
+  }
+}

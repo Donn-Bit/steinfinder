@@ -11,6 +11,8 @@ export interface Unit {
   typ: string;
   color: string;
   source: string;
+  /** Mio. Jahre vor heute: jüngere und ältere Altersgrenze der Einheit, 0 = unbekannt. */
+  ageTop: number;
   ageBottom: number;
 }
 
@@ -225,7 +227,7 @@ export function unitLabel(u: Unit): string {
 const AGE_DE: Record<string, string> = {
   Holocene: 'Holozän', Pleistocene: 'Pleistozän', Quaternary: 'Quartär', Pliocene: 'Pliozän', Miocene: 'Miozän',
   Oligocene: 'Oligozän', Eocene: 'Eozän', Paleocene: 'Paläozän', Neogene: 'Neogen', Paleogene: 'Paläogen',
-  Cenozoic: 'Känozoikum', Cretaceous: 'Kreide', Jurassic: 'Jura', Triassic: 'Trias', Mesozoic: 'Mesozoikum',
+  Tertiary: 'Tertiär', Cenozoic: 'Känozoikum', Cretaceous: 'Kreide', Jurassic: 'Jura', Triassic: 'Trias', Mesozoic: 'Mesozoikum',
   Permian: 'Perm', Carboniferous: 'Karbon', Devonian: 'Devon', Silurian: 'Silur', Ordovician: 'Ordovizium',
   Cambrian: 'Kambrium', Paleozoic: 'Paläozoikum', Precambrian: 'Präkambrium', Proterozoic: 'Proterozoikum',
   Phanerozoic: 'Phanerozoikum', Early: 'Unter-', Lower: 'Unter-', Middle: 'Mittel-', Late: 'Ober-', Upper: 'Ober-',

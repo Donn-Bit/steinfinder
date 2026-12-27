@@ -1,14 +1,21 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useMemo, useState } from 'preact/hooks';
 import { rockById } from '../app.tsx';
-import type { Rock } from '../lib/geo.ts';
+import type { GeoContext, Rock } from '../lib/geo.ts';
+import { storyAt } from '../lib/story.ts';
+import wissenData from '../data/wissen.json';
 import { loadIndex, type FotoResult, type RefImage } from '../lib/embed.ts';
 import { Icon } from './Icon.tsx';
 
 const KLASSE: Record<string, string> = { sediment: 'Sedimentgestein', magmatit: 'Magmatisches Gestein', metamorphit: 'Metamorphes Gestein', mineral: 'Mineral' };
 
+interface Wissen { entstehung: string; zeigt: string; fakten: string[] }
+const WISSEN = wissenData as Record<string, Wissen>;
+
 const hardness = (r: Rock) => (r.haerte[0] === r.haerte[1] ? `${r.haerte[0]}` : `${r.haerte[0]} bis ${r.haerte[1]}`).replace(/\./g, ',');
 
-export function RockDetail({ rock, foto, onClose, open }: { rock: Rock; foto: FotoResult | null; onClose: () => void; open: (id: string) => void }) {
+export function RockDetail({ rock, foto, ctx, onClose, open }: { rock: Rock; foto: FotoResult | null; ctx: GeoContext | null; onClose: () => void; open: (id: string) => void }) {
+  const wissen = WISSEN[rock.id];
+  const story = useMemo(() => storyAt(rock, ctx), [rock, ctx]);
   const [refs, setRefs] = useState<RefImage[]>([]);
   const base = import.meta.env.BASE_URL;
 
@@ -45,6 +52,30 @@ export function RockDetail({ rock, foto, onClose, open }: { rock: Rock; foto: Fo
           </div>
         )}
 
+        {wissen && (
+          <>
+            <h3>So entsteht {rock.art === 'mineral' ? 'das Mineral' : 'das Gestein'}</h3>
+            <p>{wissen.entstehung}</p>
+          </>
+        )}
+
+        {story && (
+          <div class={`story story-${story.passt}`}>
+            <h3><Icon name="funde" size={18} /> Hier am Fundort</h3>
+            <p>{story.ort}</p>
+            {story.zeit && <p>{story.zeit}</p>}
+            {story.hinweis && <p class="muted small">{story.hinweis}</p>}
+          </div>
+        )}
+        {!story && <p class="note">Mit Standort und geladener Karte steht hier, wann und wie das Gestein am Fundort entstanden ist.</p>}
+
+        {wissen && (
+          <>
+            <h3>Das verrät der Fund</h3>
+            <p>{wissen.zeigt}</p>
+          </>
+        )}
+
         <h3>Daran erkennst du es</h3>
         <ul class="bullets">{rock.erkennen.map((e) => <li key={e}>{e}</li>)}</ul>
         <p class="facts"><span>Härte {hardness(rock)}</span></p>
@@ -68,6 +99,13 @@ export function RockDetail({ rock, foto, onClose, open }: { rock: Rock; foto: Fo
 
         <h3>In den Alpen</h3>
         <p>{rock.wo}</p>
+
+        {wissen && wissen.fakten.length > 0 && (
+          <>
+            <h3>Wissenswert</h3>
+            <ul class="bullets">{wissen.fakten.map((x) => <li key={x}>{x}</li>)}</ul>
+          </>
+        )}
       </div>
     </div>
   );

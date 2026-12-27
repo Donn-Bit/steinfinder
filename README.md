@@ -49,6 +49,9 @@ npm run refs:index           # Index neu bauen, schreibt die Messung nach .cache
 `keys` verknüpft den Eintrag mit den englischen Gesteinsangaben der Karte (Teilwort und Gewicht).
 `npm test` prüft, ob alle Merkmalswerte und Querverweise gültig sind.
 
+Entstehung, Aussagekraft und Wissenswertes je Eintrag stehen in `src/data/wissen.json` (gleiche `id` wie in `rocks.json`).
+Den Bezug zum Fundort (Alter der Karteneinheit, Ereignisse im Alpenraum) erzeugt `src/lib/story.ts`.
+
 ## Daten und Lizenzen
 
 - Geologische Karte: [Macrostrat](https://macrostrat.org) (CC BY 4.0), in den Alpen überwiegend

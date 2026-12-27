@@ -92,7 +92,7 @@ export function App() {
       </nav>
 
       {detail && rockById(detail) && (
-        <RockDetail rock={rockById(detail)!} foto={session.fotoResult} onClose={() => setDetail(null)} open={setDetail} />
+        <RockDetail rock={rockById(detail)!} foto={session.fotoResult} ctx={pos ? ctx : null} onClose={() => setDetail(null)} open={setDetail} />
       )}
     </div>
   );
